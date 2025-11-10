@@ -1,0 +1,29 @@
+{
+	"version": 1,
+	"changelists": [
+		{
+			"guid": "00000000000000000000000000000000",
+			"description": "Default Uncontrolled Changelist",
+			"files": [
+				"C:/Users/PRASAD_Pullela/OneDrive/Documents/Unreal Projects/firstgame/Content/ThirdPerson/Blueprints/BP_ThirdPersonCharacter.uasset",
+				"C:/Users/PRASAD_Pullela/OneDrive/Documents/Unreal Projects/firstgame/Content/Characters/villager/animations/A_Attack.uasset",
+				"C:/Users/PRASAD_Pullela/OneDrive/Documents/Unreal Projects/firstgame/Content/Characters/villager/animations/A_Fall_Loop.uasset",
+				"C:/Users/PRASAD_Pullela/OneDrive/Documents/Unreal Projects/firstgame/Content/Characters/villager/animations/A_Idle.uasset",
+				"C:/Users/PRASAD_Pullela/OneDrive/Documents/Unreal Projects/firstgame/Content/Characters/villager/animations/A_Jump.uasset",
+				"C:/Users/PRASAD_Pullela/OneDrive/Documents/Unreal Projects/firstgame/Content/Characters/villager/animations/A_Land.uasset",
+				"C:/Users/PRASAD_Pullela/OneDrive/Documents/Unreal Projects/firstgame/Content/Characters/villager/animations/A_Walk.uasset",
+				"C:/Users/PRASAD_Pullela/OneDrive/Documents/Unreal Projects/firstgame/Content/Characters/villager/M_Body.uasset",
+				"C:/Users/PRASAD_Pullela/OneDrive/Documents/Unreal Projects/firstgame/Content/Characters/villager/M_Hat.uasset",
+				"C:/Users/PRASAD_Pullela/OneDrive/Documents/Unreal Projects/firstgame/Content/Characters/villager/SKM_Villager.uasset",
+				"C:/Users/PRASAD_Pullela/OneDrive/Documents/Unreal Projects/firstgame/Content/Characters/villager/SKM_Villager_PhysicsAsset.uasset",
+				"C:/Users/PRASAD_Pullela/OneDrive/Documents/Unreal Projects/firstgame/Content/Characters/villager/SKM_Villager_Skeleton.uasset",
+				"C:/Users/PRASAD_Pullela/OneDrive/Documents/Unreal Projects/firstgame/Content/Characters/villager/T_Villager.uasset",
+				"C:/Users/PRASAD_Pullela/OneDrive/Documents/Unreal Projects/firstgame/Content/Characters/villager/T_Villager_MRSS.uasset",
+				"C:/Users/PRASAD_Pullela/OneDrive/Documents/Unreal Projects/firstgame/Content/Characters/villager/animations/villager_BlendSpace1D.uasset",
+				"C:/Users/PRASAD_Pullela/OneDrive/Documents/Unreal Projects/firstgame/Content/Characters/villager/animations/ABP_villager.uasset",
+				"C:/Users/PRASAD_Pullela/OneDrive/Documents/Unreal Projects/firstgame/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/F/4G/TYFCMQ9MC435YW6FZBF5FS.uasset",
+				"C:/Users/PRASAD_Pullela/OneDrive/Documents/Unreal Projects/firstgame/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/F/4X/6IK6XS6K99Q6UU703IEH5B.uasset"
+			]
+		}
+	]
+}

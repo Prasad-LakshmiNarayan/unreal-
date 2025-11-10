@@ -1155,3 +1155,109 @@ LogConfig: Set CVar [[con.DebugEarlyDefault:1]]
 [2025.11.10-09.09.23:666][ 89]LogEOSSDK: LogEOS: SDK Config Data - Watermark: -877650155
 [2025.11.10-09.09.23:666][ 89]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 10.158147, Update Interval: 305.050201
 [2025.11.10-09.11.09:721][550]LogDerivedDataCache: C:/Users/PRASAD_Pullela/AppData/Local/UnrealEngine/Common/DerivedDataCache: Maintenance finished in +00:00:00.000 and deleted 0 files with total size 0 MiB and 0 empty folders. Scanned 0 files in 1 folders with total size 0 MiB.
+[2025.11.10-09.14.29:250][148]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 315.760468
+[2025.11.10-09.14.30:583][153]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2025.11.10-09.14.30:583][153]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 316.759918, Update Interval: 306.342957
+[2025.11.10-09.19.39:644][ 80]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 626.154846
+[2025.11.10-09.19.40:977][ 83]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2025.11.10-09.19.40:977][ 84]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 627.155701, Update Interval: 300.426636
+[2025.11.10-09.24.47:379][  3]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 933.888062
+[2025.11.10-09.24.48:711][  7]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2025.11.10-09.24.48:712][  7]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 934.887268, Update Interval: 328.589142
+[2025.11.10-09.30.32:111][ 37]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 1278.621460
+[2025.11.10-09.30.33:444][ 41]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2025.11.10-09.30.33:444][ 41]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 1279.621704, Update Interval: 348.385254
+[2025.11.10-09.36.46:191][158]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 1652.702026
+[2025.11.10-09.36.47:523][162]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2025.11.10-09.36.47:523][162]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 1653.700195, Update Interval: 346.684174
+[2025.11.10-09.43.08:266][305]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 2034.774414
+[2025.11.10-09.43.09:601][308]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2025.11.10-09.43.09:601][309]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 2035.776001, Update Interval: 359.987183
+[2025.11.10-09.49.51:679][514]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 2438.187500
+[2025.11.10-09.49.53:014][518]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2025.11.10-09.49.53:014][519]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 2439.188232, Update Interval: 324.064453
+[2025.11.10-09.56.09:769][648]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 2816.277588
+[2025.11.10-09.56.11:104][652]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2025.11.10-09.56.11:104][653]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 2817.278809, Update Interval: 341.141388
+[2025.11.10-10.02.39:507][818]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 3206.010254
+[2025.11.10-10.02.41:507][823]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2025.11.10-10.02.41:507][824]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 3207.677490, Update Interval: 328.763092
+[2025.11.10-10.08.49:907][928]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 3576.407471
+[2025.11.10-10.08.55:908][946]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2025.11.10-10.08.55:908][947]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 3582.074707, Update Interval: 317.564026
+[2025.11.10-10.11.09:723][348]LogDerivedDataCache: C:/Users/PRASAD_Pullela/AppData/Local/UnrealEngine/Common/DerivedDataCache: Maintenance finished in +00:00:00.002 and deleted 0 files with total size 0 MiB and 0 empty folders. Scanned 0 files in 1 folders with total size 0 MiB.
+[2025.11.10-10.14.58:986][ 35]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 3945.488037
+[2025.11.10-10.15.00:318][ 39]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2025.11.10-10.15.00:318][ 39]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 3946.488281, Update Interval: 352.948395
+[2025.11.10-10.21.35:733][225]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 4342.238281
+[2025.11.10-10.21.37:401][230]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2025.11.10-10.21.37:401][230]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 4343.572266, Update Interval: 345.612976
+[2025.11.10-10.28.18:476][433]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 4744.983887
+[2025.11.10-10.28.19:811][437]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2025.11.10-10.28.19:811][438]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 4745.985352, Update Interval: 305.544617
+[2025.11.10-10.34.04:879][473]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 5091.387207
+[2025.11.10-10.34.06:211][476]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2025.11.10-10.34.06:211][476]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 5092.387207, Update Interval: 340.912506
+[2025.11.10-10.40.42:275][665]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 5488.782227
+[2025.11.10-10.40.43:608][668]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2025.11.10-10.40.43:609][669]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 5489.782715, Update Interval: 344.823761
+[2025.11.10-10.47.17:041][849]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 5883.540527
+[2025.11.10-10.47.18:375][852]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2025.11.10-10.47.18:375][853]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 5884.540527, Update Interval: 326.626190
+[2025.11.10-10.53.41:139][  0]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 6267.642090
+[2025.11.10-10.53.48:139][ 22]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2025.11.10-10.53.48:139][ 22]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 6274.310059, Update Interval: 307.818848
+[2025.11.10-10.59.54:229][120]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 6640.729492
+[2025.11.10-10.59.57:232][128]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2025.11.10-10.59.57:232][129]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 6643.395508, Update Interval: 353.245026
+[2025.11.10-11.05.31:340][130]LogHttp: Warning: 0000018924788C00: request failed, libcurl error: 26 (Failed to open/read local data from file/application)
+[2025.11.10-11.05.31:340][130]LogHttp: Warning: 0000018924788C00: libcurl info message cache 0 (Re-using existing connection with host datarouter.ol.epicgames.com)
+[2025.11.10-11.05.31:340][130]LogHttp: Warning: 0000018924788C00: libcurl info message cache 1 (upload completely sent off: 291 bytes)
+[2025.11.10-11.05.31:340][130]LogHttp: Warning: 0000018924788C00: libcurl info message cache 2 (TLSv1.3 (IN), TLS alert, close notify (256):)
+[2025.11.10-11.05.31:340][130]LogHttp: Warning: 0000018924788C00: libcurl info message cache 3 (Connection died, retrying a fresh connect (retry count: 1))
+[2025.11.10-11.05.31:340][130]LogHttp: Warning: 0000018924788C00: libcurl info message cache 4 (shutting down connection #1)
+[2025.11.10-11.05.31:340][130]LogHttp: Warning: 0000018924788C00: libcurl info message cache 5 (TLSv1.3 (OUT), TLS alert, close notify (256):)
+[2025.11.10-11.05.31:340][130]LogHttp: Warning: 0000018924788C00: libcurl info message cache 6 (necessary data rewind was not possible)
+[2025.11.10-11.05.31:340][130]LogHttp: Warning: 0000018924788C00: libcurl info message cache 7 (rewind of client reader 'cr-in' failed: 65)
+[2025.11.10-11.05.31:340][130]LogHttp: Warning: 0000018924788C00: libcurl info message cache 8 (Issue another request to this URL: 'https://datarouter.ol.epicgames.com/datarouter/api/v1/public/data?SessionID=%7B0B7C90BC-4DDD-DE5D-A4AE-39A8F1F6CE3E%7D&AppID=UEEditor.Rocket.Release&AppVersion=5.6.1-44394996%2B%2B%2BUE5%2BRelease-5.6&UserID=8e8942664f2a84574ce176bc8ebb65fa%7C2afbf7de33df4ce9b86ba59c88c65e00%7C014bb0e4-9ba3-4830-bd92-bae80c2ad5da&AppEnvironment=datacollector-binary&UploadType=eteventstream')
+[2025.11.10-11.05.31:340][131]LogHttp: Warning: 0000018924788C00: libcurl info message cache 9 (necessary data rewind was not possible)
+[2025.11.10-11.05.31:340][131]LogHttp: Warning: 0000018924788C00: libcurl info message cache 10 (rewind of client reader 'cr-in' failed: 65)
+[2025.11.10-11.05.31:340][131]LogHttp: Warning: 0000018924788C00: libcurl info message cache 11 (Host datarouter.ol.epicgames.com:443 was resolved.)
+[2025.11.10-11.05.31:340][131]LogHttp: Warning: 0000018924788C00: libcurl info message cache 12 (IPv6: 64:ff9b::3210:7bf5, 64:ff9b::2cd8:443a, 64:ff9b::36a2:3369, 64:ff9b::36af:6138, 64:ff9b::36c6:871, 64:ff9b::3d8:9fd7, 64:ff9b::34cf:a7c2, 64:ff9b::342c:12e8)
+[2025.11.10-11.05.31:340][131]LogHttp: Warning: 0000018924788C00: libcurl info message cache 13 (IPv4: 54.175.97.56, 54.198.8.113, 3.216.159.215, 52.207.167.194, 52.44.18.232, 50.16.123.245, 44.216.68.58, 54.162.51.105)
+[2025.11.10-11.05.31:340][131]LogHttp: Warning: 0000018924788C00: libcurl info message cache 14 (  Trying [64:ff9b::3210:7bf5]:443...)
+[2025.11.10-11.05.31:340][131]LogHttp: Warning: 0000018924788C00: libcurl info message cache 15 (  Trying 54.175.97.56:443...)
+[2025.11.10-11.05.31:340][131]LogHttp: Warning: 0000018924788C00: libcurl info message cache 16 (SSL reusing session)
+[2025.11.10-11.05.31:340][131]LogHttp: Warning: 0000018924788C00: libcurl info message cache 17 (ALPN: curl offers http/1.1)
+[2025.11.10-11.05.31:340][131]LogHttp: Warning: 0000018924788C00: libcurl info message cache 18 (TLSv1.3 (OUT), TLS handshake, Client hello (1):)
+[2025.11.10-11.05.31:340][131]LogHttp: Warning: 0000018924788C00: libcurl info message cache 19 (TLSv1.3 (IN), TLS handshake, Server hello (2):)
+[2025.11.10-11.05.31:340][131]LogHttp: Warning: 0000018924788C00: libcurl info message cache 20 (TLSv1.3 (IN), TLS handshake, Encrypted Extensions (8):)
+[2025.11.10-11.05.31:340][131]LogHttp: Warning: 0000018924788C00: libcurl info message cache 21 (TLSv1.3 (IN), TLS handshake, Certificate (11):)
+[2025.11.10-11.05.31:340][131]LogHttp: Warning: 0000018924788C00: libcurl info message cache 22 (TLSv1.3 (IN), TLS handshake, CERT verify (15):)
+[2025.11.10-11.05.31:340][131]LogHttp: Warning: 0000018924788C00: libcurl info message cache 23 (TLSv1.3 (IN), TLS handshake, Finished (20):)
+[2025.11.10-11.05.31:340][131]LogHttp: Warning: 0000018924788C00: libcurl info message cache 24 (TLSv1.3 (OUT), TLS change cipher, Change cipher spec (1):)
+[2025.11.10-11.05.31:340][131]LogHttp: Warning: 0000018924788C00: libcurl info message cache 25 (TLSv1.3 (OUT), TLS handshake, Finished (20):)
+[2025.11.10-11.05.31:340][131]LogHttp: Warning: 0000018924788C00: libcurl info message cache 26 (SSL connection using TLSv1.3 / TLS_AES_128_GCM_SHA256 / [blank] / UNDEF)
+[2025.11.10-11.05.31:340][131]LogHttp: Warning: 0000018924788C00: libcurl info message cache 27 (ALPN: server accepted http/1.1)
+[2025.11.10-11.05.31:341][131]LogHttp: Warning: 0000018924788C00: libcurl info message cache 28 (Server certificate:)
+[2025.11.10-11.05.31:341][131]LogHttp: Warning: 0000018924788C00: libcurl info message cache 29 ( subject: CN=datarouter.cfef.live.use1a.on.epicgames.com)
+[2025.11.10-11.05.31:341][131]LogHttp: Warning: 0000018924788C00: libcurl info message cache 30 ( start date: Feb  2 00:00:00 2025 GMT)
+[2025.11.10-11.05.31:341][131]LogHttp: Warning: 0000018924788C00: libcurl info message cache 31 ( expire date: Mar  3 23:59:59 2026 GMT)
+[2025.11.10-11.05.31:341][131]LogHttp: Warning: 0000018924788C00: libcurl info message cache 32 ( subjectAltName: host "datarouter.ol.epicgames.com" matched cert's "datarouter.ol.epicgames.com")
+[2025.11.10-11.05.31:341][131]LogHttp: Warning: 0000018924788C00: libcurl info message cache 33 ( issuer: C=US; O=Amazon; CN=Amazon RSA 2048 M03)
+[2025.11.10-11.05.31:341][131]LogHttp: Warning: 0000018924788C00: libcurl info message cache 34 ( SSL certificate verify ok.)
+[2025.11.10-11.05.31:341][131]LogHttp: Warning: 0000018924788C00: libcurl info message cache 35 (  Certificate level 0: Public key type ? (2048/112 Bits/secBits), signed using sha256WithRSAEncryption)
+[2025.11.10-11.05.31:341][131]LogHttp: Warning: 0000018924788C00: libcurl info message cache 36 (  Certificate level 1: Public key type ? (2048/112 Bits/secBits), signed using sha256WithRSAEncryption)
+[2025.11.10-11.05.31:341][131]LogHttp: Warning: 0000018924788C00: libcurl info message cache 37 (  Certificate level 2: Public key type ? (2048/112 Bits/secBits), signed using sha256WithRSAEncryption)
+[2025.11.10-11.05.31:341][131]LogHttp: Warning: 0000018924788C00: libcurl info message cache 38 (Connected to datarouter.ol.epicgames.com (64:ff9b::3210:7bf5) port 443)
+[2025.11.10-11.05.31:341][131]LogHttp: Warning: 0000018924788C00: libcurl info message cache 39 (using HTTP/1.x)
+[2025.11.10-11.05.31:341][131]LogHttp: Warning: 0000018924788C00: libcurl info message cache 40 (client read function EOF fail, only 0/291 of needed bytes read)
+[2025.11.10-11.05.31:341][131]LogHttp: Warning: 0000018924788C00: libcurl info message cache 41 (closing connection #2)
+[2025.11.10-11.05.31:341][131]LogHttp: Warning: 0000018924788C00 POST https://datarouter.ol.epicgames.com/datarouter/api/v1/public/data?SessionID=%7B0B7C90BC-4DDD-DE5D-A4AE-39A8F1F6CE3E%7D&AppID=UEEditor.Rocket.Release&AppVersion=5.6.1-44394996%2B%2B%2BUE5%2BRelease-5.6&UserID=8e8942664f2a84574ce176bc8ebb65fa%7C2afbf7de33df4ce9b86ba59c88c65e00%7C014bb0e4-9ba3-4830-bd92-bae80c2ad5da&AppEnvironment=datacollector-binary&UploadType=eteventstream completed with reason 'Other' after 17.27s
+[2025.11.10-11.06.25:355][293]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 7031.858887
+[2025.11.10-11.06.27:020][298]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2025.11.10-11.06.27:020][298]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 7033.192383, Update Interval: 323.467499
+[2025.11.10-11.11.09:721][145]LogDerivedDataCache: C:/Users/PRASAD_Pullela/AppData/Local/UnrealEngine/Common/DerivedDataCache: Maintenance finished in +00:00:00.000 and deleted 0 files with total size 0 MiB and 0 empty folders. Scanned 0 files in 1 folders with total size 0 MiB.
+[2025.11.10-11.12.23:074][365]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 7389.567383
+[2025.11.10-11.12.24:408][369]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2025.11.10-11.12.24:409][369]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 7390.568359, Update Interval: 331.778931
